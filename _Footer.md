@@ -1,6 +1,9 @@
-Organizers Class
+# Organizers Class
+
 <img width="524" alt="Screenshot 2024-10-04 at 9 26 33 PM" src="https://github.com/user-attachments/assets/7d3bbc74-a35a-47a1-b738-e4cfed61d198">
-User Class
+
+# User Class
+
 <img width="521" alt="Screenshot 2024-10-04 at 9 26 27 PM" src="https://github.com/user-attachments/assets/bd4af37c-164a-43da-bf8e-9ce652c8710d">
 <img width="590" alt="Screenshot 2024-10-04 at 9 26 21 PM" src="https://github.com/user-attachments/assets/b6cbabd6-d9a6-4064-9855-6b5e3f704d29">
 <img width="528" alt="Screenshot 2024-10-04 at 9 24 50 PM" src="https://github.com/user-attachments/assets/a547d8a3-f1d8-408c-8ed5-b046fbaf6242">
