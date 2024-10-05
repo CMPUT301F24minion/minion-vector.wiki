@@ -21,11 +21,11 @@
 # firebase Class
 <img width="526" alt="Screenshot 2024-10-04 at 9 25 11 PM" src="https://github.com/user-attachments/assets/31f7d4ba-fd7e-411e-8a3a-367406937b90">
 
-#Notification class
+# Notification class
 <img width="520" alt="Screenshot 2024-10-04 at 9 25 19 PM" src="https://github.com/user-attachments/assets/afd0b307-8ac3-4f18-85ce-a00fe8e58ba6">
 
-#waitlist class
+# waitlist class
 <img width="522" alt="Screenshot 2024-10-04 at 9 26 05 PM" src="https://github.com/user-attachments/assets/6d43c50f-3f6e-4ea0-b0d8-65b604a33454">
 
-#lottery system class
+# lottery system class
 <img width="521" alt="Screenshot 2024-10-04 at 9 26 15 PM" src="https://github.com/user-attachments/assets/ef62c38f-df21-4582-b90e-c1b1a980620d">
