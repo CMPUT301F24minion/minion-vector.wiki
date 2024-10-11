@@ -1,7 +1,13 @@
 # user-all events page
 ### this screen shows the view of the different events that the user has the ability of choosing
 ![Screenshot 2024-10-10 at 7 24 01 PM](https://github.com/user-attachments/assets/25bfad1c-4a7f-4e20-bcde-5ec1a097f183)
+
 # user profile view
 ### this view gives the ability for the user to view their name, email, phone number and a picture that they chose and can choose to add in
 <img width="330" alt="Screenshot 2024-10-10 at 7 27 07 PM" src="https://github.com/user-attachments/assets/dff83dbb-6ae6-46c8-b656-91b1b182c814">
+
+# user Notifications View
+### this view gives the user to view all the notifications that the app has to offer
+<img width="328" alt="Screenshot 2024-10-10 at 7 28 38 PM" src="https://github.com/user-attachments/assets/ed7e9834-4889-45ec-8830-baa83d4e9045">
+
 
