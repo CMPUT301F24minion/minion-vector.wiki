@@ -13,3 +13,8 @@
 # Users QR-Scanner View
 ### this view shows the layout for the tab for when the user wants to scan an event 
 <img width="327" alt="Screenshot 2024-10-10 at 7 29 17 PM" src="https://github.com/user-attachments/assets/3a355eba-dd15-4de7-9bbe-9d7c2b4c0954">
+
+# User Join Event
+### this screen will show for when the user scans the QR code and this fragment will pop up giving the user the description of that event
+<img width="322" alt="Screenshot 2024-10-10 at 7 32 04 PM" src="https://github.com/user-attachments/assets/48e05346-f12f-4c4b-9612-bce08cd36a52">
+
