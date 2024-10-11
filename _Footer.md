@@ -18,3 +18,11 @@
 ### this screen will show for when the user scans the QR code and this fragment will pop up giving the user the description of that event
 <img width="322" alt="Screenshot 2024-10-10 at 7 32 04 PM" src="https://github.com/user-attachments/assets/48e05346-f12f-4c4b-9612-bce08cd36a52">
 
+# User Joined Event
+###this screen is for the event that the user has already joined, but when they click on it, they get more info, and the option to enjoin that event
+<img width="330" alt="Screenshot 2024-10-10 at 7 33 22 PM" src="https://github.com/user-attachments/assets/3156dbcd-540d-4395-9931-0ea23a475c86">
+
+
+
+
+
