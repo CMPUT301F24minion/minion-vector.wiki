@@ -10,4 +10,6 @@
 ### this view gives the user to view all the notifications that the app has to offer
 <img width="328" alt="Screenshot 2024-10-10 at 7 28 38 PM" src="https://github.com/user-attachments/assets/ed7e9834-4889-45ec-8830-baa83d4e9045">
 
-
+# Users QR-Scanner View
+### this view shows the layout for the tab for when the user wants to scan an event 
+<img width="327" alt="Screenshot 2024-10-10 at 7 29 17 PM" src="https://github.com/user-attachments/assets/3a355eba-dd15-4de7-9bbe-9d7c2b4c0954">
