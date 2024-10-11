@@ -26,6 +26,11 @@
 ### this screen will show the layout for when the user is picked for an event
 <img width="327" alt="Screenshot 2024-10-10 at 7 34 25 PM" src="https://github.com/user-attachments/assets/04786f6b-438a-428f-8997-f5dd75c11c1d">
 
+# User-Joined and part of event
+### this screen will show when the user has successfully accepted the offer
+<img width="328" alt="Screenshot 2024-10-10 at 7 42 11 PM" src="https://github.com/user-attachments/assets/ccc810f0-89a9-4d9c-91ff-c9655108e809">
+
+
 
 
 
