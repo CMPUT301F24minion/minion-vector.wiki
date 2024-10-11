@@ -22,6 +22,9 @@
 ###this screen is for the event that the user has already joined, but when they click on it, they get more info, and the option to enjoin that event
 <img width="330" alt="Screenshot 2024-10-10 at 7 33 22 PM" src="https://github.com/user-attachments/assets/3156dbcd-540d-4395-9931-0ea23a475c86">
 
+# User-Join And Selected
+### this screen will show the layout for when the user is picked for an event
+<img width="327" alt="Screenshot 2024-10-10 at 7 34 25 PM" src="https://github.com/user-attachments/assets/04786f6b-438a-428f-8997-f5dd75c11c1d">
 
 
 
