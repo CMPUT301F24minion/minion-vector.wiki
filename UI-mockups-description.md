@@ -4,11 +4,12 @@
 ## Organizer
 
 ## Admin
+5734
 
 # Story Board Use Case Flows
 
 ## Users
-<img width="5734" alt="Minion-diagram" src="https://github.com/user-attachments/assets/71dee816-9136-41bc-8a4b-b70fbd4188fa">
+<img width="6000" alt="Minion-diagram" src="https://github.com/user-attachments/assets/71dee816-9136-41bc-8a4b-b70fbd4188fa">
 
 
 
