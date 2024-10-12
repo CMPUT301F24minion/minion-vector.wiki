@@ -1,1 +1,1 @@
-https://www.figma.com/design/aiGtbjEZmeAEpUlHh2k7Ci/Minion?node-id=202-15830
+![screen decription](https://github.com/user-attachments/assets/19e520be-0885-4317-81db-6d89ddfe5bc1)
