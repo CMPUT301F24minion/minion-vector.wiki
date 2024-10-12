@@ -6,7 +6,7 @@ Preet Gami - preetgami
 
 # Project Part 2 Deliverables
 [CRC Cards](https://github.com/CMPUT301F24minion/minion-vector/wiki/CRC-cards)
-[User Interface Mockup] (https://github.com/CMPUT301F24minion/minion-vector/wiki/UI-mockups-description)
+[User Interface Mockup](https://github.com/CMPUT301F24minion/minion-vector/wiki/UI-mockups-description)
 # Project Part 3 Deliverables
 
 
