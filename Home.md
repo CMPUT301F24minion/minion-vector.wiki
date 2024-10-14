@@ -1,12 +1,12 @@
 Welcome to the minion-vector wiki!
 
-Team Members:
-<br>Preet Gami - preetgami 
-<br>Mosa yaqoobi - mosayaqoobi
-<br>Shahzaib Ahmed- Shozy3 
-<br>Drae Yong- Gitbubbub 
-<br>Junaid Memon - Mehprogrammer
-<br>Kevin - kevDeveau 
+**Team Members:**
+* Preet Gami - preetgami 
+* Mosa yaqoobi - mosayaqoobi
+* Shahzaib Ahmed- Shozy3 
+* Drae Yong- Gitbubbub 
+* Junaid Memon - Mehprogrammer
+* Kevin - kevDeveau 
 
 # Project Part 2 Deliverables
 [CRC Cards](https://github.com/CMPUT301F24minion/minion-vector/wiki/CRC-cards)
