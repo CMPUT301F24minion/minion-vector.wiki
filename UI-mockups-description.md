@@ -1,6 +1,7 @@
 # Story Board Screen Descriptions
 ## Users
-<img width="1323" alt="Screenshot 2024-10-14 at 3 53 15 PM" src="https://github.com/user-attachments/assets/a84f1398-0072-446d-80c1-23dd11e566be">
+<img width="3864" alt="Minion-2" src="https://github.com/user-attachments/assets/82320216-bd6f-463a-8f7a-8a50973d6d00">
+
 
 
 ## Organizer
