@@ -3,6 +3,8 @@
 <img width="3864" alt="Minion-pages" src="https://github.com/user-attachments/assets/a94741ac-e2ea-40cb-93af-a1d80292e4a0">
 
 ## Organizer
+![Group 2](https://github.com/user-attachments/assets/b97634de-a89a-4f25-aa38-96dc41fc8103)
+![Group 3](https://github.com/user-attachments/assets/9027608a-24c2-4c84-b08d-697a705b027c)
 
 ## Admin
 5734
