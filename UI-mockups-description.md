@@ -14,8 +14,10 @@
 # Story Board Use Case Flows
 
 ## Users
-<img width="4831" alt="Minion-2" src="https://github.com/user-attachments/assets/4fd90e58-1af3-49e3-b09f-c62da6d7c0ac">
+<img width="6000" alt="Minion-diagram" src="https://github.com/user-attachments/assets/71dee816-9136-41bc-8a4b-b70fbd4188fa">
 
+## Admin
+<img width="6000" alt="Admin Arrows" src="https://github.com/user-attachments/assets/d0be33b4-3375-42c9-9a2d-ff37a8f03464">
 
 
 
