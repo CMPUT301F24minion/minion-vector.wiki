@@ -17,6 +17,9 @@
 ## Users
 <img width="6000" alt="Minion-diagram" src="https://github.com/user-attachments/assets/71dee816-9136-41bc-8a4b-b70fbd4188fa">
 
+## Organizer
+![Organizer](https://github.com/user-attachments/assets/acdaf6b9-373b-4c04-8ddf-4b343c842e47)
+
 ## Admin
 <img width="6000" alt="Admin Arrows" src="https://github.com/user-attachments/assets/d0be33b4-3375-42c9-9a2d-ff37a8f03464">
 
