@@ -5,7 +5,7 @@
 
 
 ## Organizer
-![Org 1](https://github.com/user-attachments/assets/f03fbe79-12ab-4987-82d0-68ceacca2534)
+![Org 1](https://github.com/user-attachments/assets/c9813e14-7270-4682-8b4e-af7415133cf7)
 ![Org 2](https://github.com/user-attachments/assets/8bad13c1-22fa-461d-8deb-8202408511d8)
 
 
