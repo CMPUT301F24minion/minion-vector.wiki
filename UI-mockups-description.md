@@ -1,27 +1,32 @@
 # Story Board Screen Descriptions
 ## Users
-<img width="3864" alt="Minion-2" src="https://github.com/user-attachments/assets/82320216-bd6f-463a-8f7a-8a50973d6d00">
+![Users Fragments](https://github.com/user-attachments/assets/e48bc57e-d0ec-4f19-bd05-df48d430a6a0)
+
 
 
 
 ## Organizer
-![Org 1](https://github.com/user-attachments/assets/c9813e14-7270-4682-8b4e-af7415133cf7)
-![Org 2](https://github.com/user-attachments/assets/8bad13c1-22fa-461d-8deb-8202408511d8)
+![Organizer Fragments](https://github.com/user-attachments/assets/8bd953be-433b-4f85-8ea6-1a4da827b025)
+
 
 
 ## Admin
-![Admin](https://github.com/user-attachments/assets/39679644-1a48-4f8b-8f9b-f717a610ae5d)
+![Admin Fragments](https://github.com/user-attachments/assets/13174375-7f6b-4602-a86d-feaf77258ecc)
+
 
 # Story Board Use Case Flows
 
 ## Users
-<img width="6000" alt="Minion-diagram" src="https://github.com/user-attachments/assets/71dee816-9136-41bc-8a4b-b70fbd4188fa">
+![Users Layout](https://github.com/user-attachments/assets/883c886d-1cf9-4176-9342-20a28dd8c351)
+
 
 ## Organizer
-![Organizer](https://github.com/user-attachments/assets/acdaf6b9-373b-4c04-8ddf-4b343c842e47)
+![Organizer Layout](https://github.com/user-attachments/assets/54be22be-3242-4689-bbe8-fb2be38f7028)
+
 
 ## Admin
-<img width="6000" alt="Admin Arrows" src="https://github.com/user-attachments/assets/d0be33b4-3375-42c9-9a2d-ff37a8f03464">
+![Admin Layout](https://github.com/user-attachments/assets/caea06cc-efc3-4805-b748-20d2eda08ffc)
+
 
 
 
