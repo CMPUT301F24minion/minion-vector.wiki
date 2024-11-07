@@ -15,9 +15,6 @@
 # QR CODE Class
 <img width="526" alt="Screenshot 2024-10-04 at 9 24 57 PM" src="https://github.com/user-attachments/assets/c27ebdf3-1e28-4290-b43e-a4c4a651072c">
 
-# IMAGE UPLOADER Class
-<img width="526" alt="Screenshot 2024-10-04 at 9 25 04 PM" src="https://github.com/user-attachments/assets/54adf408-ad0d-48ae-b9fd-e18fdaf4536a">
-
 # firebase Class
 <img width="526" alt="Screenshot 2024-10-04 at 9 25 11 PM" src="https://github.com/user-attachments/assets/31f7d4ba-fd7e-411e-8a3a-367406937b90">
 
