@@ -9,31 +9,39 @@ The project board contains more information on actual work distribution.
 nb: work may have been done through out the time and not recorded
 
 ## 16 OCT 2024
-- Discuss the firestore implementation
-- General plan for project and work break down.
-- Initialize Pages For Admin (Drae and Mosa)
-- Initialize Pages for Organizer (Drae and Mosa)
-- Initialize Pages for User (Drae and Mosa)
-- Plan Sign up Role selection (Preet, Mosa, Junaid and Kevin)
+- Discuss the firestore implementation (everyone)
+- General plan for project and work break down (everyone)
+- Initialize Pages For Admin, Organizer, User (drae, mosa)
+- Plan Sign up Role selection and implement the basics (preet, mosa, junaid and kevin)
 
 
 ## 23 OCT 2024
-- Implemented log in page (Mosa and Preet)
-- Generate Pfp (Junaid)
-- Upload images for events, profiles (Mosa) 
-- instantiate mvc pattern (Preet and Junaid) 
-- incorporate changes from TA to add more documentation to the app
-- Plan to add more tests (Everyone)
-- Add mintutes and history of todos
+- UI corrections (kevin)
+- Implemented log in page (mosa and preet, kevin corrected)
+- Generate Pfp (junaid)
+- Upload images for events, profiles (mosa) 
+- use images to display for events, profiles (kevin)
+- instantiate mvc pattern (preet and junaid) 
+- incorporate changes from TA to add more documentation to the app (javadoc, headers)
+- organizer lotto (kevin, drae)
+- worked on organizer create event (mosa, kevin)
+- organizer display my events, attendee display attending events (kevin)
+- Plan to add more tests (everyone)
+- Add minutes and history of todos
 
 ## 30 OCT 2024
-- implement qr code scanner(Preet)
-- admin functionalities backend (Mosa)
-- show events(Drae and Kevin)
+- implement qr code scanner (preet)
+- admin functionalities backend (mosa, shahzaib)
+- show events(drae and kevin)
+- added better documentation (kevin, drae, shahzaib, mosa, junaid, preet)
 
 ## 6 NOV 2024
-
-- join and unjoin event for scanning(Preet)
-- generate profile pic(Junaid , Mosa)
-- more work for db(Preet, Kevin )
-- Plan Admin work(Shazaib and Mosa)
+- attempted to revamp ui on sign in (branch not merged for halfway check, save for later) (kevin)
+- removed redundancy by adding collection specific search and set for db (branch not merged for halfway check, save for later) (kevin)
+- join and unjoin event for scanning (preet)
+- implemented qr (preet, mosa)
+- generate profile pic (junaid , mosa)
+- refactor db for clarity (preet, kevin )
+- Plan Admin work (shazaib and mosa)
+- plan notifications or push notifications (drae, kevin)
+- worked on ui testing, unit testing, integration testing (drae, junaid, preet, mosa, kevin, shahzaib)
