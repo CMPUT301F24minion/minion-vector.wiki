@@ -18,7 +18,8 @@ Welcome to the minion-vector wiki!
 <br>[Project Timeline](https://github.com/orgs/CMPUT301F24minion/projects/1)
 <br>[Sprint plan/progress track](https://github.com/CMPUT301F24minion/minion-vector/wiki/Sprint-Plans)
 <br>[User classes](https://github.com/CMPUT301F24minion/minion-vector/tree/main/app/src/main/java/com/example/minion_project/user)
-<br>[Organjizer classes](https://github.com/CMPUT301F24minion/minion-vector/tree/main/app/src/main/java/com/example/minion_project/Organizer)
+<br>[Organizer classes](https://github.com/CMPUT301F24minion/minion-vector/tree/main/app/src/main/java/com/example/minion_project/organizer)
+<br>[Admin classes](https://github.com/CMPUT301F24minion/minion-vector/tree/main/app/src/main/java/com/example/minion_project/admin)
 
 
 
