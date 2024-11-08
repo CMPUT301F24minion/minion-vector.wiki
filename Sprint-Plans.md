@@ -23,7 +23,10 @@ nb: work may have been done through out the time and not recorded
 - Upload images for events, profiles (Mosa) 
 - instantiate mvc pattern (Preet and Junaid) 
 - incorporate changes from TA to add more documentation to the app
-- Plan to add more tests (Everyone)
+- organizer lotto (kevin, drae)
+- worked on organizer create event (mosa, kevin)
+- organizer display my events, attendee display attending events (kevin)
+- Plan to add more tests (everyone)
 - Add mintutes and history of todos
 
 ## 30 OCT 2024
@@ -32,8 +35,9 @@ nb: work may have been done through out the time and not recorded
 - show events(Drae and Kevin)
 
 ## 6 NOV 2024
-
+- attempted to revamp ui on sign in (branch not merged for halfway check, save for later) kevin
+- removed redundancy by adding collection specific search and set for db (branch not merged for halfway check, save for later)
 - join and unjoin event for scanning(Preet)
 - generate profile pic(Junaid , Mosa)
-- more work for db(Preet, Kevin )
+- refactor db for clarity (Preet, Kevin )
 - Plan Admin work(Shazaib and Mosa)
