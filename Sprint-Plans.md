@@ -11,22 +11,29 @@ nb: work may have been done through out the time and not recorded
 ## 16 OCT 2024
 - Discuss the firestore implementation
 - General plan for project and work break down.
+- Initialize Pages For Admin (Drae and Mosa)
+- Initialize Pages for Organizer (Drae and Mosa)
+- Initialize Pages for User (Drae and Mosa)
+- Plan Sign up Role selection (Preet, Mosa, Junaid and Kevin)
+
 
 ## 23 OCT 2024
-- log in page
-- instantiate mvc pattern
-- launch new activity for each role
-- tabs for each page
+- Implemented log in page (Mosa and Preet)
+- Generate Pfp (Junaid)
+- Upload images for events, profiles (Mosa) 
+- instantiate mvc pattern (Preet and Junaid) 
 - incorporate changes from TA to add more documentation to the app
-- add more tests
+- Plan to add more tests (Everyone)
 - Add mintutes and history of todos
 
 ## 30 OCT 2024
-- implement qr code scanner
-- admin functionalities backend
-- show events
+- implement qr code scanner(Preet)
+- admin functionalities backend (Mosa)
+- show events(Drae and Kevin)
 
 ## 6 NOV 2024
-- join and unjoin event for scanning
-- generate profile pic
-- more work for db
+
+- join and unjoin event for scanning(Preet)
+- generate profile pic(Junaid , Mosa)
+- more work for db(Preet, Kevin )
+- Plan Admin work(Shazaib and Mosa)
