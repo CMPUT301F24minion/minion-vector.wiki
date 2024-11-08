@@ -12,7 +12,7 @@ Welcome to the minion-vector wiki!
 [CRC Cards](https://github.com/CMPUT301F24minion/minion-vector/wiki/CRC-cards)
 <br>[User Interface Mockup](https://github.com/CMPUT301F24minion/minion-vector/wiki/UI-mockups-description)
 <br>[Product Backlog](https://github.com/CMPUT301F24minion/minion-vector/issues)
-<br>[Work Distribution](https://github.com/CMPUT301F24minion/minion-vector/wiki/Work-Distribution)
+
 # Project Part 3 Deliverables
 
 
