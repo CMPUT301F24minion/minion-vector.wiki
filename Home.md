@@ -16,6 +16,7 @@ Welcome to the minion-vector wiki!
 # Project Part 3 Deliverables
 [UML Diagram](https://github.com/CMPUT301F24minion/minion-vector/wiki/UML-Diagram)
 <br>[Project Timeline](https://github.com/orgs/CMPUT301F24minion/projects/1)
+<br>[Sprint plan/progress track](https://github.com/CMPUT301F24minion/minion-vector/wiki/Sprint-Plans)
 
 
 
