@@ -48,5 +48,6 @@ nb: work may have been done through out the time and not recorded
 
 ## 21 NOV 2024
 - designing
-[Untitled Notebook.pdf](https://github.com/user-attachments/files/17837814/Untitled.Notebook.pdf)
-[Untitled Notebook (1).pdf](https://github.com/user-attachments/files/17837818/Untitled.Notebook.1.pdf)
+![Untitled Notebook_page-0001](https://github.com/user-attachments/assets/f35caa5f-c733-49e0-a385-0315dd34c01e)
+![Untitled Notebook (1)_page-0001](https://github.com/user-attachments/assets/f0927eca-39b1-4864-b2d4-08f0190a89fa)
+
