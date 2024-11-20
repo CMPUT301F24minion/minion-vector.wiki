@@ -45,3 +45,8 @@ nb: work may have been done through out the time and not recorded
 - Plan Admin work (shazaib and mosa)
 - plan notifications or push notifications (drae, kevin)
 - worked on ui testing, unit testing, integration testing (drae, junaid, preet, mosa, kevin, shahzaib)
+
+## 21 NOV 2024
+- designing
+[Untitled Notebook.pdf](https://github.com/user-attachments/files/17837814/Untitled.Notebook.pdf)
+[Untitled Notebook (1).pdf](https://github.com/user-attachments/files/17837818/Untitled.Notebook.1.pdf)
