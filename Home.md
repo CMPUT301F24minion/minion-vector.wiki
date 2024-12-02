@@ -14,7 +14,7 @@ Welcome to the minion-vector wiki!
 <br>[Product Backlog](https://github.com/CMPUT301F24minion/minion-vector/issues)
 
 # Project Part 3 Deliverables
-[UML Diagram](https://github.com/CMPUT301F24minion/minion-vector/wiki/UML-Diagram)
+[UML Diagram](https://github.com/user-attachments/assets/7511b335-af68-4a24-8e28-b5fd7b17b474)
 <br>[Project Timeline](https://github.com/orgs/CMPUT301F24minion/projects/1)
 <br>[Sprint plan/progress track](https://github.com/CMPUT301F24minion/minion-vector/wiki/Sprint-Plans)
 <br>[User classes](https://github.com/CMPUT301F24minion/minion-vector/tree/main/app/src/main/java/com/example/minion_project/user)
