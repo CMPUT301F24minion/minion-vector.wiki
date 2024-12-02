@@ -6,26 +6,26 @@
 
 
 ## Organizer
-![Organizer Fragments](https://github.com/user-attachments/assets/8bd953be-433b-4f85-8ea6-1a4da827b025)
+![Organizer Fragments](https://github.com/user-attachments/assets/9779f554-7159-4ad1-806b-11444e4a6d4f)
 
 
 
 ## Admin
-![Admin Fragments](https://github.com/user-attachments/assets/13174375-7f6b-4602-a86d-feaf77258ecc)
+![Admin Fragments](https://github.com/user-attachments/assets/73c33776-886b-4878-80e2-3e972bcea7e7)
 
 
 # Story Board Use Case Flows
 
 ## Users
-![Users Layout](https://github.com/user-attachments/assets/883c886d-1cf9-4176-9342-20a28dd8c351)
+![Users Layout](https://github.com/user-attachments/assets/113f3649-d90b-4d13-a08f-a7a060f04e55)
 
 
 ## Organizer
-![Organizer Layout](https://github.com/user-attachments/assets/54be22be-3242-4689-bbe8-fb2be38f7028)
+![Organizer Layout](https://github.com/user-attachments/assets/1b87cff1-7d60-49e5-954b-3278afb13511)
 
 
 ## Admin
-![Admin Layout](https://github.com/user-attachments/assets/caea06cc-efc3-4805-b748-20d2eda08ffc)
+![Admin Layout](https://github.com/user-attachments/assets/a63c3627-f7a6-402a-a17c-0b7d65ad4d5a)
 
 
 
