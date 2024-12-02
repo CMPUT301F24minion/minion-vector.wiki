@@ -27,4 +27,5 @@ Welcome to the minion-vector wiki!
 # Project Part 4 Deliverables
 [UML Diagram](https://github.com/user-attachments/assets/5116f94e-974f-479e-8638-2e527afe7780)
 <br>[project Timeline](https://github.com/orgs/CMPUT301F24minion/projects/1)
+<br>[UI mockups](https://github.com/CMPUT301F24minion/minion-vector/wiki/UI-mockups-description)
 
