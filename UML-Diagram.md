@@ -1,5 +1,6 @@
 ## UML Diagram
-<img width="1415" alt="Screenshot 2024-11-08 at 3 34 44 PM" src="https://github.com/user-attachments/assets/8203fb6d-d5b6-49f7-9e54-c2864ee235a7">
+<img width="1138" alt="FinalUML" src="https://github.com/user-attachments/assets/2223a4ed-5d80-40f0-9842-2c1c7000807e">
+
 
 green - Organizer section
 <br> blue - User section
