@@ -1,6 +1,6 @@
 # Story Board Screen Descriptions
 ## Users
-![Users Fragments](<img width="935" alt="user screen desc" src="https://github.com/user-attachments/assets/0250e8ea-28dc-4d53-ab7f-ee32b44e1357">)
+![Users Fragments](https://github.com/user-attachments/assets/0250e8ea-28dc-4d53-ab7f-ee32b44e1357)
 
 
 
