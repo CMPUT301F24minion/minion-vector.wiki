@@ -47,7 +47,12 @@ nb: work may have been done through out the time and not recorded
 - worked on ui testing, unit testing, integration testing (drae, junaid, preet, mosa, kevin, shahzaib)
 
 ## 21 NOV 2024
-- designing
+- here is our design for implementing the lottery system and notifcations
 ![Untitled Notebook_page-0001](https://github.com/user-attachments/assets/f35caa5f-c733-49e0-a385-0315dd34c01e)
 ![Untitled Notebook (1)_page-0001](https://github.com/user-attachments/assets/f0927eca-39b1-4864-b2d4-08f0190a89fa)
 
+## 28 NOV 2024
+- implemented the lottery system (preet,drae)
+- implement the notifcations (moosa)
+- finish admin user stories (shazaib)
+- ui and user attending events page (kevin)
